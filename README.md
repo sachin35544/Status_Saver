@@ -13,11 +13,11 @@ Status Saver uses Android's **Storage Access Framework (SAF)** to access status 
 
 ## Screenshots
 
-_Add your app screenshots to `screenshots/` using these filenames._
+_App screenshots:_
 
 | Status Gallery | Folder Access | Media Viewer |
 |:---:|:---:|:---:|
-| ![Status gallery](screenshots/home.png) | ![Folder access](screenshots/folder-access.png) | ![Media viewer](screenshots/media-viewer.png) |
+| ![Status gallery](screenshots/image.png) | ![Folder access](screenshots/image%20(1).png) | ![Media viewer](screenshots/Image%20(2).png) |
 
 ## Features
 
@@ -55,7 +55,7 @@ _Add your app screenshots to `screenshots/` using these filenames._
 
 ## Source Code Access
 
-This repository is intended as a **project showcase**; the complete application source is not included here. For a technical walkthrough or read-only source access, please get in touch using the repository's contact route.
+This repository is intended as a **project showcase**; the complete application source is not included here. For a technical walkthrough or read-only source access, contact the maintainer using the links below.
 
 ## Project Structure
 
@@ -76,7 +76,16 @@ Status_Saver/
 
 ## Contact
 
-For a code walkthrough, implementation details, or read-only source access, please contact the project maintainer through the repository's GitHub contact options.
+For a code walkthrough, implementation details, or read-only source access:
+
+<p align="center">
+  <a href="mailto:sachinkumawat.n@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sachinkumawat.n%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email sachinkumawat.n@gmail.com" />
+  </a>
+  <a href="https://github.com/sachin35544">
+    <img src="https://img.shields.io/badge/GitHub-sachin35544-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub sachin35544" />
+  </a>
+</p>
 
 ## Disclaimer
 
